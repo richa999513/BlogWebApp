@@ -1,0 +1,10 @@
+SQLAlchemy
+fastapi
+aiosqlite
+pydantic
+greenlet
+requests
+uvicorn
+Jinja2
+email-validator
+pydantic[email]

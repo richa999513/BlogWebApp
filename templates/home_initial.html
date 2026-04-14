@@ -1,0 +1,9 @@
+{% extends "layout_initial.html" %}
+    {% block content %}
+        {# {% %} is used for looping #}
+        {# {{}} is used for dislpaying #}
+        {% for post in posts %} 
+            <h2>{{ post.title }}</h2>  
+            <p>{{ post.content }}</p>
+        {% endfor %}
+    {% endblock content %}
